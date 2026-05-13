@@ -1,0 +1,44 @@
+# Data
+mimic-iii-clinical-database-demo-1.4/
+
+# Model artifacts (large binary files)
+output/models/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
+.venv
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Reports & presentations (not for repo)
+*.pdf
+*.pptx
+REPORT.md
+
+# Temp scripts
+strip_comments.py
+fill_ppt.py
+generate_report.py
+insert_images.py
+report_guidelines/
